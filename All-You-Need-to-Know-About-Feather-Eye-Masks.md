@@ -38,4 +38,4 @@ When you decide to wear a feather mask to the next masquerade party you plan on 
 
 •	Quality 
 
-If you are looking for good quality [https://www.ilovemasks.com/](feather eye masks) or other varieties of masks that you can wear to the masquerade parties, then check out the given link today. We deal with a wide range of masks meant to bring color and a spark of creativity to your final look.
+If you are looking for good quality [feather eye masks](https://www.ilovemasks.com/) or other varieties of masks that you can wear to the masquerade parties, then check out the given link today. We deal with a wide range of masks meant to bring color and a spark of creativity to your final look.
