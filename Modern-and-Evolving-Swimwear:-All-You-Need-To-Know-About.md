@@ -10,12 +10,18 @@ The leg covering swimwear gets up to thighs, and the quality changed for the com
 
 Bikini of girls comes in two pieces one is for the upper body, and the other is for the lower body part. For the competition or whether it is for just to enjoy on the sea beach if you are likely to buy the swimwear, in modern days what we call as bikini then Australian swimwear are the best as they represent the modern and comfort both on the one hand.
 
-**Here are some of the brands that one can go for if wants something best on the beach. **
+### Here are some of the brands that one can go for if wants something best on the beach
+
 •	Seafolly
+
 •	Aqua Blu
+
 •	She made me
+
 •	Peony
+
 •	Zimmermann
+
 •	Ephemera
 
 These are some of the known brands that nowadays are more attracting peoples. When we talk about the athlete's swimwear, then Speedo and the Nike make high speed specialized swimwear for the athletes. 
