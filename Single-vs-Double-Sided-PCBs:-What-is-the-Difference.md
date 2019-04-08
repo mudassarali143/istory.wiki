@@ -11,7 +11,7 @@ With the copper and the components on one side, the wiring is connected on the o
 
 •	These boards are highly cost-effective when it comes to the cost analysis required in their production and manufacturing process. The design is pretty basic, and this is why it is possible for every manufacturer to understand the concept behind these boards and make them to perfection. 
 
-•	If you are looking for circuits that are low density and require simple electronics of [RayMing PCB Assembly](https://www.raypcb.com/), then single sided PCBs would hold to be the best choice for them. 
+•	If you are looking for circuits that are low density and require simple electronics of [Ray PCB](https://www.raypcb.com/), then single sided PCBs would hold to be the best choice for them. 
 
 •	Since the design is simple, you can expect to encounter fewer problems during the production phase. This means that the manufacturers can risk making these in bulk without having to worry about any possible complications. 
 
