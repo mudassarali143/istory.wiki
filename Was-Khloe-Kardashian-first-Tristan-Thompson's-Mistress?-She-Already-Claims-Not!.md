@@ -1,4 +1,4 @@
-![Khloe Kardashian first Tristan Thompson's Mistress](https://ibb.co/x7CdWF5)
+[Khloe Kardashian first Tristan Thompson's Mistress](https://ibb.co/x7CdWF5)
 
 Jordan Craig (27) has sued her ex, Tristan Thompson (28). She claims that the basketball player cheated on her with reality star Khloé Kardashian (34) after she told him she was pregnant. 
 
