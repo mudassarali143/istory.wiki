@@ -23,7 +23,7 @@ The recovery process may require additional steps to enforce payment even after 
 ## Justice Served’s Commitment to Ethical Debt Recovery
 Debt recovery can be challenging, especially when debtors face financial difficulties. Justice Served Debt Recovery places great importance on ethical practices, treating each debtor with dignity and respect. The firm recognises the importance of safeguarding its clients’ reputations, approaching each case with a balance of firm resolve and sensitivity.
 
-Justice Served strictly adheres to UK laws governing debt recovery practices, ensuring compliance with regulations such as the Financial Conduct Authority (FCA) guidelines and high standards for fair treatment. By adopting an ethical approach, Justice Served has built a reputation for reliability and respect, making it the go-to partner for businesses seeking recovery and a reputable, legally sound approach to debt collection.
+Justice Served strictly adheres to UK laws governing debt recovery practices, ensuring compliance with regulations such as the  and high standards for fair treatment. By adopting an ethical approach, Justice Served has built a reputation for reliability and respect, making it the go-to partner for businesses seeking recovery and a reputable, legally sound approach to debt collection.
 
 ## How Justice Served Stands Out
 What sets Justice Served Debt Recovery apart in a competitive field is its unwavering commitment to client satisfaction, ethical standards, and results-oriented solutions. Key attributes include:
